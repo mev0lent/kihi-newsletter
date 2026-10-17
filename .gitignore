@@ -1,0 +1,10 @@
+# Kontaktlisten und Zugangsdaten lokal halten.
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.vcf
+.env
+.env.*
+*.pem
+*.key

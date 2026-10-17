@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Reiterhof Kinderhilfe: Newsletter [[AUSGABE]]</title>
+    <!-- shortcut: mobile Regeln stehen für die bisherige E-Mail-Kompatibilität auch im Body; erst nach Clienttests zusammenführen. -->
+    <style>
+        @media screen and (max-width: 600px) {
+            .email-container { width: 100% !important; margin: auto !important; }
+            .pad-mobile { padding: 20px !important; }
+
+            .news-img-right { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
+            .news-img-right img { margin: 0 auto !important; }
+            .news-text-left { display: block !important; width: 100% !important; }
+            .news-spacer { display: none !important; }
+
+            .news-img-left { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
+            .news-img-left img { margin: 0 auto !important; }
+            .news-text-right { display: block !important; width: 100% !important; }
+            .paten-img { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
+            .paten-text { display: block !important; width: 100% !important; padding-left: 0 !important; }
+            .donation-options { width:100% !important; }
+            .donation-option { display:block !important; width:100% !important; padding:5px 0 !important; }
+        }
+    </style>
+
+    
+
+<!-- Preheader -->
+    <div style="display:none; max-height:0px; overflow:hidden; font-size:1px; color:#F5F0E8;">
+        [[VORSCHAUTEXT]]
+        &nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;&nbsp;&zwnj;
+    </div>
+
+<p style="margin:12px; text-align:center; font-family:Arial,sans-serif; font-size:13px;"><a href="{{ mirror }}" style="color:#2D4A1E; text-decoration:underline;">Im Browser ansehen</a></p>
+
+    <center style="background-color:#F5F0E8; width:100%;">
+        <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%">
+            <tr>
+                <td>
+                    <table class="email-container" role="presentation" cellspacing="0" cellpadding="0" border="0"
+                        width="660" style="margin:30px auto;">
+
+                        <!-- ═══ HEADER ═══ -->
+                        <tr>
+                            <td style="background-color:#2D4A1E; padding:0; border-radius:12px 12px 0 0; overflow:hidden;">
+                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                                    <tr>
+                                        <td style="background: linear-gradient(90deg, #8B6914 0%, #C9A227 35%, #8B6914 70%, #C9A227 100%); height:5px; font-size:0; line-height:0;">&nbsp;</td>
+                                    </tr>
+                                </table>
+                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                                    <tr>
+                                        <td style="padding:36px 40px 30px; text-align:center;">
+                                            <div style="font-family: Georgia, serif; font-size:11px; letter-spacing:4px; text-transform:uppercase; color:#C9A227; margin-bottom:12px;">
+                                                Reiterhof Kinderhilfe e.V.</div>
+                                            <h1 style="margin:0; font-family: Georgia, serif; font-size:34px; font-weight:400; color:#FDFAF3; line-height:1.2; letter-spacing:-0.5px;">
+                                                Neuigkeiten<br><em style="color:#A8C97A; font-style:italic;">vom Hof</em>
+                                            </h1>
+                                            <div style="margin:20px auto 0; width:50px; height:2px; background: linear-gradient(90deg, transparent, #C9A227, transparent);"></div>
+                                            <p style="margin:16px 0 0; font-family: Arial, sans-serif; font-size:13px; color:#B8C9A0; letter-spacing:1px;">
+                                                [[AUSGABE]] &nbsp;·&nbsp; Ludwigshafen am Rhein
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+
+                        <!-- ═══ HERO IMAGE ═══ -->
+                        <tr>
+                            <td style="padding:0; background-color:#2D4A1E;">
+                                <img src="[[TITELBILD_URL]]"
+                                    width="660" alt="[[TITELBILD_BESCHREIBUNG]]"
+                                    style="width:100%; max-width:660px; height:auto; display:block;">
+                            </td>
+                        </tr>
+
+                        <!-- INTRO -->
+<tr><td class="pad-mobile" style="background-color:#FDFAF3; padding:32px 44px;">
+<p style="font-family:Arial,sans-serif; font-size:15px; color:#2A2A1E;">{% if contact.FIRSTNAME %}Hallo {{ contact.FIRSTNAME }},{% else %}Liebe Freunde und Unterstützer,{% endif %}</p>
+<p style="font-size:17px; line-height:1.75; color:#2A2A1E;">[[EINLEITUNG]]</p>
+</td></tr>
+<!-- BERICHT 1: Block für weitere Berichte kopieren oder ganz entfernen -->
+<tr><td class="pad-mobile" style="background-color:#FDFAF3; padding:24px 44px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="news-text-left" style="vertical-align:top;"><h2 style="font-size:22px; font-weight:400; color:#2D4A1E;">[[BERICHT_1_TITEL]]</h2><p style="font-family:Arial,sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">[[BERICHT_1_TEXT]]</p></td><td class="news-spacer" width="20">&nbsp;</td><td class="news-img-right" width="160" style="vertical-align:top;"><img src="[[BERICHT_1_BILD_URL]]" alt="[[BERICHT_1_BILDBESCHREIBUNG]]" width="160" style="width:160px; height:auto; display:block; border-radius:8px;"></td>
+</tr></table></td></tr>
+<!-- BERICHT 2: Block für weitere Berichte kopieren oder ganz entfernen -->
+<tr><td class="pad-mobile" style="background-color:#FDFAF3; padding:24px 44px;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr>
+<td class="news-img-left" width="160" style="vertical-align:top;"><img src="[[BERICHT_2_BILD_URL]]" alt="[[BERICHT_2_BILDBESCHREIBUNG]]" width="160" style="width:160px; height:auto; display:block; border-radius:8px;"></td><td class="news-spacer" width="20">&nbsp;</td><td class="news-text-right" style="vertical-align:top;"><h2 style="font-size:22px; font-weight:400; color:#2D4A1E;">[[BERICHT_2_TITEL]]</h2><p style="font-family:Arial,sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">[[BERICHT_2_TEXT]]</p></td>
+</tr></table></td></tr>
+<!-- TERMINE: Absatz für weitere Termine kopieren -->
+<tr><td class="pad-mobile" style="background-color:#EEF4E5; padding:32px 44px; border-left:4px solid #2D4A1E;">
+<h2 style="font-size:22px; font-weight:400; color:#2D4A1E;">Nächste Termine</h2>
+<p style="font-family:Arial,sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;"><strong>[[TERMIN_DATUM_UHRZEIT]] · [[TERMIN_TITEL]]</strong><br>[[TERMIN_DETAILS]]</p>
+<a href="https://www.reiterhof-kinderhilfe.de/neuigkeiten-termine" style="font-family:Arial,sans-serif; color:#2D4A1E;">Alle Termine auf unserer Website</a>
+</td></tr>
+<!-- ═══ SPENDEN CTA ═══ -->
+                        <tr>
+                            <td style="background-color:#FDFAF3; padding:36px 44px; text-align:center; border-top:3px solid #C9A227;" class="pad-mobile">
+                                <p style="margin:0 0 6px; font-family:Arial, sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">
+                                    Jetzt spenden</p>
+                                <h3 style="margin:0 0 12px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#2D4A1E; line-height:1.3;">
+                                    Jede Spende bringt<br><em style="color:#C9A227;">ein Kind zum Strahlen</em>
+                                </h3>
+                                <p style="margin:0 0 24px; font-family:Arial, sans-serif; font-size:14px; line-height:1.6; color:#4A4A3A;">
+                                    Überweisen Sie direkt, so einfach wie möglich:
+                                </p>
+
+                                <!-- Betragsbuttons -->
+                                <table class="donation-options" role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto 28px;">
+                                    <tr>
+                                        <td class="donation-option" style="padding:0 5px;">
+                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2010%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2010%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
+                                                style="display:inline-block; background-color:#FDFAF3; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 16px; border-radius:4px;">
+                                                10 €
+                                            </a>
+                                        </td>
+                                        <td class="donation-option" style="padding:0 5px;">
+                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2025%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2025%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
+                                                style="display:inline-block; background-color:#2D4A1E; color:#FDFAF3; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:13px 20px; border-radius:4px;">
+                                                25 €
+                                            </a>
+                                        </td>
+                                        <td class="donation-option" style="padding:0 5px;">
+                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2050%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2050%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
+                                                style="display:inline-block; background-color:#FDFAF3; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 16px; border-radius:4px;">
+                                                50 €
+                                            </a>
+                                        </td>
+                                        <td class="donation-option" style="padding:0 5px;">
+                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende&body=Hallo%2C%0A%0Aich%20m%C3%B6chte%20_%20%E2%82%AC%20spenden%20und%20werde%20den%20Betrag%20%C3%BCberweisen%20(DE90%205455%200010%200193%204007%2069).%0A%0AVielen%20Dank!"
+                                                style="display:inline-block; background-color:#FDFAF3; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:13px; font-weight:700; text-decoration:none; padding:11px 14px; border-radius:4px;">
+                                                Anderer Betrag
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <!-- IBAN Box -->
+                                <table role="presentation" cellpadding="0" cellspacing="0" border="0"
+                                    style="margin:0 auto; background-color:#EEF4E5; border:1px solid #C9A227; border-radius:6px; width:100%; max-width:420px;">
+                                    <tr>
+                                        <td style="padding:16px 20px; text-align:left;">
+                                            <p style="margin:0 0 6px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:2px; text-transform:uppercase; color:#2D4A1E;">Bankverbindung</p>
+                                            <p style="margin:0 0 4px; font-family:Arial, sans-serif; font-size:13px; color:#3A3A2A;">Sparkasse Vorderpfalz</p>
+                                            <p style="margin:0 0 2px; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">
+                                                IBAN&nbsp;&nbsp;<span style="font-family:'Courier New', monospace; font-size:14px; color:#2D4A1E; letter-spacing:1px; font-weight:700;">DE90 5455 0010 0193 4007 69</span></p>
+                                            <p style="margin:4px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">
+                                                BIC&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-family:'Courier New', monospace; font-size:13px; color:#2D4A1E;">LUHSDE6AXXX</span>
+                                            </p>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <p style="margin:16px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#6A7A5A; line-height:1.7;">
+                                    Klick auf einen Betrag öffnet Ihr E-Mail-Programm mit einer fertigen Nachricht an uns.<br>Spendenbescheinigung auf Anfrage.
+                                </p>
+                            </td>
+                        </tr>
+
+                        <!-- ═══ PATENPFERD SPOTLIGHT ═══ -->
+                        <tr>
+                            <td style="background-color:#F5F0E8; padding:36px 44px;" class="pad-mobile">
+                                <p style="margin:0 0 20px; font-family:Arial, sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">
+                                    🐴 &nbsp;Patenpferd des Monats</p>
+                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                                    <tr>
+                                        <td class="paten-img" width="140" style="vertical-align:top;">
+                                            <div style="display:inline-block; width:120px; height:120px; border-radius:60px; border:3px solid #C9A227; overflow:hidden; box-sizing:border-box;">
+                                                <img src="[[PATENPFERD_BILD_URL]]"
+                                                    alt="[[PATENPFERD_BILDBESCHREIBUNG]]" width="114"
+                                                    style="width:114px; height:114px; object-fit:cover; display:block; object-position: center center;">
+                                            </div>
+                                        </td>
+                                        <td class="paten-text" style="padding-left:20px; vertical-align:top;">
+                                            <h3 style="margin:0 0 8px; font-family: Georgia, serif; font-size:20px; font-weight:400; color:#2D4A1E;">[[PATENPFERD_NAME]]</h3>
+                                            <p style="margin:0 0 12px; font-family:Arial, sans-serif; font-size:12px; color:#8B6914; letter-spacing:1px; text-transform:uppercase;">
+                                                [[PATENPFERD_STECKBRIEF]]
+                                            </p>
+                                            <p style="margin:0; font-family:Arial, sans-serif; font-size:14px; line-height:1.7; color:#4A4A3A;">
+                                                [[PATENPFERD_TEXT]]
+                                            </p>
+                                            <a href="https://www.reiterhof-kinderhilfe.de/kontakt"
+                                                style="display:inline-block; margin-top:14px; font-family:Arial, sans-serif; font-size:12px; color:#2D4A1E; font-weight:600; text-decoration:none; border-bottom:2px solid #C9A227; padding-bottom:2px;">
+                                                Pate werden →
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </table>
+                            </td>
+                        </tr>
+
+                        <!-- ═══ FOOTER ═══ -->
+                        <tr>
+                            <td style="background-color:#2A2A1E; padding:32px 44px; border-radius:0 0 12px 12px; text-align:center;" class="pad-mobile">
+                                <div style="margin:0 0 12px; font-family:Arial, sans-serif; font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#C9A227;">
+                                    Reiterhof Kinderhilfe e.V.</div>
+                                <p style="margin:0 0 8px; font-family:Arial, sans-serif; font-size:13px; color:#E8E0CC; line-height:1.6;">
+                                    Spreeallee 3 · 67071 Ludwigshafen am Rhein<br>
+                                    <a href="tel:0621678993" style="color:#E8E0CC; text-decoration:underline;">06 21 / 67 89 93</a>
+                                    &nbsp;·&nbsp;
+                                    <a href="mailto:reiterhof-kinderhilfe@web.de" style="color:#E8E0CC; text-decoration:underline;">reiterhof-kinderhilfe@web.de</a>
+                                </p>
+                                <p style="margin:20px 0 0; font-family:Arial, sans-serif; font-size:13px; color:#E8E0CC; line-height:1.6;">
+                                    Du erhältst diesen Newsletter, weil du dich angemeldet hast.<br>
+                                    <a href="{{ unsubscribe }}" style="color:#E8E0CC; text-decoration:underline;">Abmelden</a> &nbsp;·&nbsp;
+                                    <a href="https://www.reiterhof-kinderhilfe.de/datenschutz" style="color:#E8E0CC; text-decoration:underline;">Datenschutz</a>
+                                </p>
+                            </td>
+                        </tr>
+
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </center>
+</body>
+
+</html>
