@@ -13,3 +13,6 @@
 # Ausgeliefert werden die Web-Kopien aus dem Website-Repo (public/newsletter/JJJJ-MM/).
 /20??-??/originale/
 /20??-??/*.jpg
+
+# Empfangene Testmails enthalten Empfängeradressen und Tracking-Links.
+*.eml
