@@ -8,3 +8,8 @@
 .env.*
 *.pem
 *.key
+
+# Bilder einer Ausgabe bleiben lokal: Originale und Web-Kopien.
+# Ausgeliefert werden die Web-Kopien aus dem Website-Repo (public/newsletter/JJJJ-MM/).
+/20??-??/originale/
+/20??-??/*.jpg
