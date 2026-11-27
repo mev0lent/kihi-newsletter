@@ -16,22 +16,20 @@
         body { margin: 0 !important; padding: 0 !important; background-color: #FFFFFF; }
 
         @media screen and (max-width: 600px) {
-            .email-container { width: 100% !important; margin: auto !important; }
-            .pad-mobile { padding: 20px !important; }
-            .news-img-right { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
-            .news-img-right img { margin: 0 auto !important; }
-            .news-text-left { display: block !important; width: 100% !important; }
-            .news-spacer { display: none !important; }
-            .news-accent { display: none !important; }
-            .news-img-left { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
-            .news-img-left img { margin: 0 auto !important; }
-            .news-text-right { display: block !important; width: 100% !important; }
-            .stack { display: block !important; width: 100% !important; padding: 0 0 10px !important; }
-            .stack-band { display: block !important; width: 100% !important; border-left: 0 !important; }
-            .paten-img { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
-            .paten-text { display: block !important; width: 100% !important; padding-left: 0 !important; }
-            .donation-options { width:100% !important; }
-            .donation-option { display:block !important; width:100% !important; padding:5px 0 !important; }
+            .email-container { width: 100% !important; }
+            .outer { padding-top: 8px !important; padding-bottom: 0 !important; }
+            .round-top, .round-bottom { border-radius: 0 !important; }
+            .pad-mobile { padding-left: 20px !important; padding-right: 20px !important; }
+            .col { display: block !important; width: 100% !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }
+            .col-img img { width: 100% !important; max-width: 100% !important; }
+            .col-accent { padding-left: 14px !important; }
+            .col-gap { padding-bottom: 10px !important; }
+            .band-text { border-left: 0 !important; border-top: 1px solid #4A6A30 !important; margin-top: 14px !important; padding-top: 14px !important; }
+            .center-mobile { text-align: center !important; }
+            .h1-mobile { font-size: 30px !important; }
+            .h2-mobile { font-size: 22px !important; }
+            .num-mobile { font-size: 34px !important; }
+            .btn { margin-bottom: 8px !important; }
         }
     </style>
 </head>
@@ -41,22 +39,20 @@
     <!-- Gmail-App (iOS/Android) ignoriert <style> im <head>: dieselben mobilen Regeln hier im <body> wiederholt. -->
     <style>
         @media screen and (max-width: 600px) {
-            .email-container { width: 100% !important; margin: auto !important; }
-            .pad-mobile { padding: 20px !important; }
-            .news-img-right { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
-            .news-img-right img { margin: 0 auto !important; }
-            .news-text-left { display: block !important; width: 100% !important; }
-            .news-spacer { display: none !important; }
-            .news-accent { display: none !important; }
-            .news-img-left { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
-            .news-img-left img { margin: 0 auto !important; }
-            .news-text-right { display: block !important; width: 100% !important; }
-            .stack { display: block !important; width: 100% !important; padding: 0 0 10px !important; }
-            .stack-band { display: block !important; width: 100% !important; border-left: 0 !important; }
-            .paten-img { display: block !important; width: 100% !important; text-align: center !important; padding-bottom: 16px !important; }
-            .paten-text { display: block !important; width: 100% !important; padding-left: 0 !important; }
-            .donation-options { width:100% !important; }
-            .donation-option { display:block !important; width:100% !important; padding:5px 0 !important; }
+            .email-container { width: 100% !important; }
+            .outer { padding-top: 8px !important; padding-bottom: 0 !important; }
+            .round-top, .round-bottom { border-radius: 0 !important; }
+            .pad-mobile { padding-left: 20px !important; padding-right: 20px !important; }
+            .col { display: block !important; width: 100% !important; max-width: 100% !important; padding-left: 0 !important; padding-right: 0 !important; }
+            .col-img img { width: 100% !important; max-width: 100% !important; }
+            .col-accent { padding-left: 14px !important; }
+            .col-gap { padding-bottom: 10px !important; }
+            .band-text { border-left: 0 !important; border-top: 1px solid #4A6A30 !important; margin-top: 14px !important; padding-top: 14px !important; }
+            .center-mobile { text-align: center !important; }
+            .h1-mobile { font-size: 30px !important; }
+            .h2-mobile { font-size: 22px !important; }
+            .num-mobile { font-size: 34px !important; }
+            .btn { margin-bottom: 8px !important; }
         }
     </style>
 
@@ -69,13 +65,13 @@
     <p style="margin:12px; text-align:center; font-family:Arial,sans-serif; font-size:13px;"><a href="{{ mirror }}" style="color:#2D4A1E; text-decoration:underline;">Im Browser ansehen</a></p>
 
     <table role="presentation" cellspacing="0" cellpadding="0" border="0" width="100%" bgcolor="#FFFFFF" style="background-color:#FFFFFF;">
-<tr><td align="center" style="padding:30px 0;">
+<tr><td class="outer" align="center" style="padding:30px 0;">
 <!--[if mso]><table role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" width="660"><tr><td><![endif]-->
                     <table class="email-container" role="presentation" align="center" cellspacing="0" cellpadding="0" border="0" width="100%" style="max-width:660px; margin:0 auto;">
 
                         <!-- ═══ HEADER ═══ -->
                         <tr>
-                            <td style="background-color:#2D4A1E; padding:0; border-radius:12px 12px 0 0; overflow:hidden;">
+                            <td class="round-top" style="background-color:#2D4A1E; padding:0; border-radius:12px 12px 0 0; overflow:hidden;">
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                     <tr>
                                         <td style="background: linear-gradient(90deg, #8B6914 0%, #C9A227 35%, #8B6914 70%, #C9A227 100%); background-color:#C9A227; height:5px; font-size:0; line-height:0;">&nbsp;</td>
@@ -83,10 +79,10 @@
                                 </table>
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                     <tr>
-                                        <td style="padding:36px 40px 30px; text-align:center;">
+                                        <td class="pad-mobile" style="padding:36px 40px 30px; text-align:center;">
                                             <div style="font-family: Georgia, serif; font-size:11px; letter-spacing:4px; text-transform:uppercase; color:#C9A227; margin-bottom:12px;">
                                                 Reiterhof Kinderhilfe e.V.</div>
-                                            <h1 style="margin:0; font-family: Georgia, serif; font-size:34px; font-weight:400; color:#FDFAF3; line-height:1.2; letter-spacing:-0.5px;">
+                                            <h1 class="h1-mobile" style="margin:0; font-family: Georgia, serif; font-size:34px; font-weight:400; color:#FDFAF3; line-height:1.2; letter-spacing:-0.5px;">
                                                 Neuigkeiten<br><em style="color:#A8C97A; font-style:italic;">vom Hof</em>
                                             </h1>
                                             <div style="margin:20px auto 0; width:50px; height:2px; background: linear-gradient(90deg, transparent, #C9A227, transparent); background-color:#C9A227;"></div>
@@ -102,7 +98,7 @@
                             </td>
                         </tr>
 
-                        <!-- ═══ HERO IMAGE + BILDUNTERSCHRIFT ═══ -->
+                        <!-- ═══ TITELBILD + BILDUNTERSCHRIFT ═══ -->
                         <tr>
                             <td style="padding:0; background-color:#2D4A1E;">
                                 <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/heldenawards-2026-gruppenbild.jpg"
@@ -111,15 +107,15 @@
                             </td>
                         </tr>
                         <tr>
-                            <td style="background-color:#2D4A1E; padding:10px 44px 12px; text-align:center;">
+                            <td class="pad-mobile" style="background-color:#2D4A1E; padding:10px 44px 12px; text-align:center;">
                                 <p style="margin:0; font-family: Georgia, serif; font-size:13px; font-style:italic; color:#B8C9A0;">
                                     Die acht Gewinnerprojekte der RheinNeckarHelden Awards 2026, mittendrin die Kinderhilfe</p>
                             </td>
                         </tr>
 
-                        <!-- ═══ INTRO ═══ -->
+                        <!-- ═══ EINLEITUNG ═══ -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:40px 44px 28px;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#FFFFFF; padding:40px 44px 28px;">
                                 <p style="margin:0 0 12px; font-family: Georgia, serif; font-size:19px; font-style:italic; line-height:1.5; color:#2D4A1E;">
                                     Liebe Freundinnen und Freunde, liebe Unterstützerinnen und Unterstützer,</p>
                                 <p style="margin:0; font-family: Georgia, serif; font-size:17px; line-height:1.75; color:#2A2A1E;">
@@ -127,119 +123,123 @@
                                     <strong>Viel Freude beim Lesen!</strong>
                                 </p>
 
-                                <!-- In dieser Ausgabe -->
+                                <!-- In dieser Ausgabe: zwei Spalten, rutschen auf schmalen Bildschirmen untereinander -->
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:26px; background-color:#F5F0E8; border-radius:8px;">
                                     <tr>
-                                        <td style="padding:18px 22px 8px;" colspan="2">
-                                            <p style="margin:0; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">In dieser Ausgabe</p>
-                                        </td>
-                                    </tr>
-                                    <tr>
-                                        <td class="stack-band" width="50%" style="padding:0 22px 16px; vertical-align:top; font-family:Arial, sans-serif; font-size:14px; line-height:1.9; color:#2D4A1E;">
-                                            <span style="color:#C9A227;">✦</span>&nbsp; 25.000 € für unsere Koppel<br>
-                                            <span style="color:#C9A227;">✦</span>&nbsp; Sankt Martin<br>
-                                            <span style="color:#C9A227;">✦</span>&nbsp; Martinsmarkt in Erpolzheim<br>
-                                            <span style="color:#C9A227;">✦</span>&nbsp; Strom von der Sonne
-                                        </td>
-                                        <td class="stack-band" width="50%" style="padding:0 22px 16px; vertical-align:top; font-family:Arial, sans-serif; font-size:14px; line-height:1.9; color:#2D4A1E;">
-                                            <span style="color:#C9A227;">✦</span>&nbsp; Abschied von Giovanni<br>
-                                            <span style="color:#C9A227;">✦</span>&nbsp; Einladung zur Weihnachtsfeier<br>
-                                            <span style="color:#C9A227;">✦</span>&nbsp; Pferd des Monats: Franz
+                                        <td style="padding:18px 22px 14px; font-size:0;">
+                                            <p style="margin:0 0 6px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">In dieser Ausgabe</p>
+<!--[if mso]><table role="presentation" width="528" cellpadding="0" cellspacing="0" border="0"><tr><td width="264" valign="top"><![endif]-->
+                                            <div class="col" style="display:inline-block; width:100%; max-width:262px; vertical-align:top; font-family:Arial, sans-serif; font-size:14px; line-height:1.9; color:#2D4A1E;">
+                                                <span style="color:#C9A227;">✦</span>&nbsp; 25.000 € für unsere Koppel<br>
+                                                <span style="color:#C9A227;">✦</span>&nbsp; Sankt Martin<br>
+                                                <span style="color:#C9A227;">✦</span>&nbsp; Martinsmarkt in Erpolzheim<br>
+                                                <span style="color:#C9A227;">✦</span>&nbsp; Strom von der Sonne
+                                            </div>
+<!--[if mso]></td><td width="264" valign="top"><![endif]-->
+                                            <div class="col" style="display:inline-block; width:100%; max-width:262px; vertical-align:top; font-family:Arial, sans-serif; font-size:14px; line-height:1.9; color:#2D4A1E;">
+                                                <span style="color:#C9A227;">✦</span>&nbsp; Abschied von Giovanni<br>
+                                                <span style="color:#C9A227;">✦</span>&nbsp; Einladung zur Weihnachtsfeier<br>
+                                                <span style="color:#C9A227;">✦</span>&nbsp; Pferd des Monats: Franz
+                                            </div>
+<!--[if mso]></td></tr></table><![endif]-->
                                         </td>
                                     </tr>
                                 </table>
                             </td>
                         </tr>
 
-                        <!-- DIVIDER -->
+                        <!-- TRENNLINIE -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:0 44px;">
+                            <td class="pad-mobile" style="background-color:#FFFFFF; padding:0 44px;">
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                     <tr><td style="border-top:1px solid #E8E0CC; font-size:0; line-height:0;">&nbsp;</td></tr>
                                 </table>
                             </td>
                         </tr>
 
-                        <!-- ═══ BERICHT 1: RheinNeckarHelden Awards ═══ -->
+                        <!-- ═══ BERICHT: RheinNeckarHelden Awards. Bild rechts, auf dem Handy oben (dir=rtl) ═══ -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:32px 44px 20px;" class="pad-mobile">
-                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                                    <tr>
-                                        <td class="news-accent" width="8" style="background-color:#C9A227; border-radius:4px; font-size:0;">&nbsp;</td>
-                                        <td class="news-spacer" width="16">&nbsp;</td>
-                                        <td class="news-text-left" style="vertical-align:top;">
-                                            <p style="margin:0 0 4px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">🏆 &nbsp;Ausgezeichnet</p>
-                                            <h2 style="margin:4px 0 12px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#2D4A1E; line-height:1.3;">
-                                                25.000 Euro für unsere Koppel!
-                                            </h2>
-                                            <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
-                                                Großartige Nachrichten: Am 27. November wurde die Kinderhilfe bei den <strong>RheinNeckarHelden Awards</strong> der VR Bank Rhein-Neckar ausgezeichnet!
-                                            </p>
-                                            <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
-                                                Die VR Bank hat den Preis in diesem Jahr zum zweiten Mal ausgeschrieben. Gemeinnützige Vereine aus der Region konnten sich mit ihren Projekten bewerben. Aus rund 50 Bewerbungen kamen zwölf in die engere Wahl, und bei der Preisverleihung in der Zentrale der VR Bank in der Augustaanlage in Mannheim wurden acht Projekte mit jeweils 25.000 Euro ausgezeichnet, darunter unser Projekt <strong>„Starke Pferde für starke Kinder“</strong>.
-                                            </p>
-                                            <p style="margin:0; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
-                                                Ein herzliches Dankeschön an die VR Bank Rhein-Neckar und an alle, die für uns abgestimmt haben!
-                                            </p>
-                                        </td>
-                                        <td class="news-spacer" width="20">&nbsp;</td>
-                                        <td class="news-img-right" width="160" style="vertical-align:top;">
-                                            <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/heldenawards-2026-preis-hochgehalten.jpg"
-                                                alt="Der Preis für die Kinderhilfe wird auf der Bühne der RheinNeckarHelden Awards hochgehalten" width="160"
-                                                style="width:160px; height:auto; display:block; border-radius:8px;">
-                                        </td>
-                                    </tr>
-                                </table>
+                            <td class="pad-mobile" dir="rtl" style="background-color:#FFFFFF; padding:32px 44px 20px; font-size:0; text-align:center;">
+<!--[if mso]><table role="presentation" width="572" cellpadding="0" cellspacing="0" border="0" dir="rtl"><tr><td width="180" valign="top" dir="ltr"><![endif]-->
+                                <div class="col col-img" dir="ltr" style="display:inline-block; width:100%; max-width:180px; vertical-align:top; padding:0 0 18px 20px; box-sizing:border-box;">
+                                    <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/heldenawards-2026-preis-hochgehalten.jpg"
+                                        alt="Der Preis für die Kinderhilfe wird auf der Bühne der RheinNeckarHelden Awards hochgehalten" width="160"
+                                        style="width:100%; max-width:160px; height:auto; display:block; border-radius:8px;">
+                                </div>
+<!--[if mso]></td><td width="392" valign="top" dir="ltr"><![endif]-->
+                                <div class="col col-accent" dir="ltr" style="display:inline-block; width:100%; max-width:390px; vertical-align:top; text-align:left; box-sizing:border-box; border-left:4px solid #C9A227; padding-left:16px;">
+                                    <p style="margin:0 0 4px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">🏆 &nbsp;Ausgezeichnet</p>
+                                    <h2 class="h2-mobile" style="margin:4px 0 12px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#2D4A1E; line-height:1.3;">
+                                        25.000 Euro für unsere Koppel!
+                                    </h2>
+                                    <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
+                                        Großartige Nachrichten: Am 27. November wurde die Kinderhilfe bei den <strong>RheinNeckarHelden Awards</strong> der VR Bank Rhein-Neckar ausgezeichnet!
+                                    </p>
+                                    <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
+                                        Die VR Bank hat den Preis in diesem Jahr zum zweiten Mal ausgeschrieben. Gemeinnützige Vereine aus der Region konnten sich mit ihren Projekten bewerben. Aus rund 50 Bewerbungen kamen zwölf in die engere Wahl, und bei der Preisverleihung in der Zentrale der VR Bank in der Augustaanlage in Mannheim wurden acht Projekte mit jeweils 25.000 Euro ausgezeichnet, darunter unser Projekt <strong>„Starke Pferde für starke Kinder“</strong>.
+                                    </p>
+                                    <p style="margin:0; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
+                                        Ein herzliches Dankeschön an die VR Bank Rhein-Neckar und an alle, die für uns abgestimmt haben!
+                                    </p>
+                                </div>
+<!--[if mso]></td></tr></table><![endif]-->
                             </td>
                         </tr>
-                        <!-- Zahlenband Award -->
+                        <!-- Zahlenband -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:0 44px 36px;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#FFFFFF; padding:16px 44px 36px;">
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#2D4A1E; border-radius:8px;">
                                     <tr>
-                                        <td class="stack-band" width="42%" style="padding:22px 10px 22px 26px; vertical-align:middle;">
-                                            <p style="margin:0; font-family: Georgia, serif; font-size:38px; line-height:1; color:#C9A227;">25.000 €</p>
-                                            <p style="margin:6px 0 0; font-family:Arial, sans-serif; font-size:10px; letter-spacing:2px; text-transform:uppercase; color:#B8C9A0;">Preisgeld</p>
-                                        </td>
-                                        <td class="stack-band" style="padding:22px 26px; vertical-align:middle; border-left:1px solid #4A6A30;">
-                                            <p style="margin:0; font-family: Georgia, serif; font-size:16px; line-height:1.6; color:#FDFAF3;">
-                                                Damit bauen wir im kommenden Jahr einen <em style="color:#A8C97A;">neuen Zaun für unsere oberen Koppeln</em>.</p>
+                                        <td style="padding:22px 26px; font-size:0; text-align:left;">
+<!--[if mso]><table role="presentation" width="520" cellpadding="0" cellspacing="0" border="0"><tr><td width="200" valign="middle"><![endif]-->
+                                            <div class="col" style="display:inline-block; width:100%; max-width:200px; vertical-align:middle;">
+                                                <p class="num-mobile" style="margin:0; font-family: Georgia, serif; font-size:38px; line-height:1; color:#C9A227;">25.000 €</p>
+                                                <p style="margin:6px 0 0; font-family:Arial, sans-serif; font-size:10px; letter-spacing:2px; text-transform:uppercase; color:#B8C9A0;">Preisgeld</p>
+                                            </div>
+<!--[if mso]></td><td width="320" valign="middle"><![endif]-->
+                                            <div class="col band-text" style="display:inline-block; width:100%; max-width:318px; vertical-align:middle; box-sizing:border-box; border-left:1px solid #4A6A30; padding-left:24px;">
+                                                <p style="margin:0; font-family: Georgia, serif; font-size:16px; line-height:1.6; color:#FDFAF3;">
+                                                    Damit bauen wir im kommenden Jahr einen <em style="color:#A8C97A;">neuen Zaun für unsere oberen Koppeln</em>.</p>
+                                            </div>
+<!--[if mso]></td></tr></table><![endif]-->
                                         </td>
                                     </tr>
                                 </table>
                             </td>
                         </tr>
 
-                        <!-- ═══ BERICHT 2: Sankt Martin (Nachtblock) ═══ -->
+                        <!-- ═══ BERICHT: Sankt Martin (Nachtblock). Bild links ═══ -->
                         <tr>
-                            <td style="background-color:#2D4A1E; padding:36px 44px 12px;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#2D4A1E; padding:36px 44px 0;">
                                 <p style="margin:0 0 4px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#C9A227;">🏮 &nbsp;Rückblick · Sankt Martin</p>
-                                <h2 style="margin:4px 0 18px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#FDFAF3; line-height:1.3;">
+                                <h2 class="h2-mobile" style="margin:4px 0 18px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#FDFAF3; line-height:1.3;">
                                     Sankt Jutta und Sankt Leon haben <em style="color:#A8C97A;">Sankt Martin gewuppt</em>
                                 </h2>
-                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                                    <tr>
-                                        <td class="news-img-left" width="160" style="vertical-align:top;">
-                                            <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/st-martin-umzug-melvin.jpg"
-                                                alt="Sankt Martin im roten Mantel auf unserem Norweger Melvin beim Umzug" width="160"
-                                                style="width:160px; height:auto; display:block; border-radius:8px; border:2px solid #C9A227;">
-                                        </td>
-                                        <td class="news-spacer" width="20">&nbsp;</td>
-                                        <td class="news-text-right" style="vertical-align:top;">
-                                            <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#E8E0CC;">
-                                                Bei <strong style="color:#FDFAF3;">vier Sankt-Martins-Umzügen</strong> in verschiedenen Stadtteilen waren unsere Pferde mit Jutta und Leon als Sankt Martin im Einsatz. Vielen Dank an alle Helferinnen und Helfer, die das möglich gemacht haben!
-                                            </p>
-                                            <p style="margin:0; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#E8E0CC;">
-                                                Vorher haben wir mit Hilfe der <strong style="color:#FDFAF3;">Freiwilligen Feuerwehr Ruchheim</strong> zu Hause geübt: Wir haben ein Feuer gemacht, Martinslieder gesungen und unsere Pferde getestet. Melvin und Dario haben das wunderbar gemacht, sowohl bei der Probe als auch beim richtigen Einsatz!
-                                            </p>
-                                        </td>
-                                    </tr>
-                                </table>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="pad-mobile" style="background-color:#2D4A1E; padding:0 44px; font-size:0; text-align:center;">
+<!--[if mso]><table role="presentation" width="572" cellpadding="0" cellspacing="0" border="0"><tr><td width="180" valign="top"><![endif]-->
+                                <div class="col col-img" style="display:inline-block; width:100%; max-width:180px; vertical-align:top; padding:0 20px 18px 0; box-sizing:border-box;">
+                                    <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/st-martin-umzug-melvin.jpg"
+                                        alt="Sankt Martin im roten Mantel auf unserem Norweger Melvin beim Umzug" width="160"
+                                        style="width:100%; max-width:160px; height:auto; display:block; border-radius:8px;">
+                                </div>
+<!--[if mso]></td><td width="392" valign="top"><![endif]-->
+                                <div class="col" style="display:inline-block; width:100%; max-width:390px; vertical-align:top; text-align:left;">
+                                    <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#E8E0CC;">
+                                        Bei <strong style="color:#FDFAF3;">vier Sankt-Martins-Umzügen</strong> in verschiedenen Stadtteilen waren unsere Pferde mit Jutta und Leon als Sankt Martin im Einsatz. Vielen Dank an alle Helferinnen und Helfer, die das möglich gemacht haben!
+                                    </p>
+                                    <p style="margin:0; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#E8E0CC;">
+                                        Vorher haben wir mit Hilfe der <strong style="color:#FDFAF3;">Freiwilligen Feuerwehr Ruchheim</strong> zu Hause geübt: Wir haben ein Feuer gemacht, Martinslieder gesungen und unsere Pferde getestet. Melvin und Dario haben das wunderbar gemacht, sowohl bei der Probe als auch beim richtigen Einsatz!
+                                    </p>
+                                </div>
+<!--[if mso]></td></tr></table><![endif]-->
                             </td>
                         </tr>
                         <!-- Bilderpaar Martinsprobe -->
                         <tr>
-                            <td style="background-color:#2D4A1E; padding:20px 44px 32px;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#2D4A1E; padding:24px 44px 32px;">
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                     <tr>
                                         <td width="50%" style="padding-right:6px; vertical-align:top;">
@@ -260,50 +260,46 @@
                             </td>
                         </tr>
 
-                        <!-- ═══ BERICHT 3: Martinsmarkt Erpolzheim ═══ -->
+                        <!-- ═══ BERICHT: Martinsmarkt Erpolzheim. Bild rechts, auf dem Handy oben ═══ -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:36px 44px 32px;" class="pad-mobile">
-                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                                    <tr>
-                                        <td class="news-accent" width="8" style="background-color:#C9A227; border-radius:4px; font-size:0;">&nbsp;</td>
-                                        <td class="news-spacer" width="16">&nbsp;</td>
-                                        <td class="news-text-left" style="vertical-align:top;">
-                                            <p style="margin:0 0 4px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">Vor Ort</p>
-                                            <h2 style="margin:4px 0 12px; font-family: Georgia, serif; font-size:22px; font-weight:400; color:#2D4A1E; line-height:1.3;">
-                                                Martinsmarkt in Erpolzheim
-                                            </h2>
-                                            <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
-                                                Am Wochenende des 7. und 8. November war die Kinderhilfe beim Martinsmarkt in Erpolzheim mit einem kleinen Informationsstand vertreten. Der Stand war gut besucht, und viele Besucherinnen und Besucher haben sich über unsere Arbeit mit den Therapiepferden informiert.
-                                            </p>
-                                            <p style="margin:0; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
-                                                Der Martinsmarkt fand in diesem Jahr <strong>zugunsten der Kinderhilfe</strong> statt: Alle Standbetreiber haben eine kleine Spende an uns überwiesen. Dafür danken wir von Herzen!
-                                            </p>
-                                        </td>
-                                        <td class="news-spacer" width="20">&nbsp;</td>
-                                        <td class="news-img-right" width="160" style="vertical-align:top;">
-                                            <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/martinsmarkt-erpolzheim-infostand.jpg"
-                                                alt="Unser Infostand beim Martinsmarkt in Erpolzheim mit dem Banner „Therapeutisches Reiten schenkt Mut!“" width="160"
-                                                style="width:160px; height:auto; display:block; border-radius:8px;">
-                                        </td>
-                                    </tr>
-                                </table>
+                            <td class="pad-mobile" dir="rtl" style="background-color:#FFFFFF; padding:36px 44px 32px; font-size:0; text-align:center;">
+<!--[if mso]><table role="presentation" width="572" cellpadding="0" cellspacing="0" border="0" dir="rtl"><tr><td width="180" valign="top" dir="ltr"><![endif]-->
+                                <div class="col col-img" dir="ltr" style="display:inline-block; width:100%; max-width:180px; vertical-align:top; padding:0 0 18px 20px; box-sizing:border-box;">
+                                    <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/martinsmarkt-erpolzheim-infostand.jpg"
+                                        alt="Unser Infostand beim Martinsmarkt in Erpolzheim mit dem Banner „Therapeutisches Reiten schenkt Mut!“" width="160"
+                                        style="width:100%; max-width:160px; height:auto; display:block; border-radius:8px;">
+                                </div>
+<!--[if mso]></td><td width="392" valign="top" dir="ltr"><![endif]-->
+                                <div class="col col-accent" dir="ltr" style="display:inline-block; width:100%; max-width:390px; vertical-align:top; text-align:left; box-sizing:border-box; border-left:4px solid #C9A227; padding-left:16px;">
+                                    <p style="margin:0 0 4px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">Vor Ort</p>
+                                    <h2 class="h2-mobile" style="margin:4px 0 12px; font-family: Georgia, serif; font-size:22px; font-weight:400; color:#2D4A1E; line-height:1.3;">
+                                        Martinsmarkt in Erpolzheim
+                                    </h2>
+                                    <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
+                                        Am Wochenende des 7. und 8. November war die Kinderhilfe beim Martinsmarkt in Erpolzheim mit einem kleinen Informationsstand vertreten. Der Stand war gut besucht, und viele Besucherinnen und Besucher haben sich über unsere Arbeit mit den Therapiepferden informiert.
+                                    </p>
+                                    <p style="margin:0; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
+                                        Der Martinsmarkt fand in diesem Jahr <strong>zugunsten der Kinderhilfe</strong> statt: Alle Standbetreiber haben eine kleine Spende an uns überwiesen. Dafür danken wir von Herzen!
+                                    </p>
+                                </div>
+<!--[if mso]></td></tr></table><![endif]-->
                             </td>
                         </tr>
 
-                        <!-- DIVIDER -->
+                        <!-- TRENNLINIE -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:0 44px;">
+                            <td class="pad-mobile" style="background-color:#FFFFFF; padding:0 44px;">
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                     <tr><td style="border-top:1px solid #E8E0CC; font-size:0; line-height:0;">&nbsp;</td></tr>
                                 </table>
                             </td>
                         </tr>
 
-                        <!-- ═══ BERICHT 4: Photovoltaik TWL (Zeitungsartikel bewusst nicht als Bild: Rechte RHEINPFALZ) ═══ -->
+                        <!-- ═══ BERICHT: Photovoltaik TWL (Zeitungsartikel bewusst nicht als Bild: Rechte RHEINPFALZ) ═══ -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:32px 44px 36px;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#FFFFFF; padding:32px 44px 36px;">
                                 <p style="margin:0 0 4px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">☀️ &nbsp;Nachhaltigkeit</p>
-                                <h2 style="margin:4px 0 12px; font-family: Georgia, serif; font-size:22px; font-weight:400; color:#2D4A1E; line-height:1.3;">
+                                <h2 class="h2-mobile" style="margin:4px 0 12px; font-family: Georgia, serif; font-size:22px; font-weight:400; color:#2D4A1E; line-height:1.3;">
                                     Strom von der Sonne: Danke, TWL!
                                 </h2>
                                 <p style="margin:0 0 12px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
@@ -312,41 +308,43 @@
                                 <p style="margin:0 0 22px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
                                     Das Geld, das wir dadurch sparen, können wir dauerhaft für unsere therapeutische Arbeit einsetzen. Die Spende kommt also <strong>direkt unseren Pferden und Patienten zugute</strong>. Wir freuen uns sehr und bedanken uns von Herzen bei der TWL!
                                 </p>
-                                <!-- Zahlenkacheln -->
-                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                                    <tr>
-                                        <td class="stack" width="33%" style="padding:0 5px 0 0; vertical-align:top;">
-                                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF4E5; border-top:3px solid #C9A227; border-radius:0 0 6px 6px;">
-                                                <tr><td style="padding:14px 10px; text-align:center;">
-                                                    <p style="margin:0; font-family: Georgia, serif; font-size:24px; color:#2D4A1E;">13 kWp</p>
-                                                    <p style="margin:4px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">Leistung der Anlage</p>
-                                                </td></tr>
-                                            </table>
-                                        </td>
-                                        <td class="stack" width="34%" style="padding:0 5px; vertical-align:top;">
-                                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF4E5; border-top:3px solid #C9A227; border-radius:0 0 6px 6px;">
-                                                <tr><td style="padding:14px 10px; text-align:center;">
-                                                    <p style="margin:0; font-family: Georgia, serif; font-size:24px; color:#2D4A1E;">ca. 35 %</p>
-                                                    <p style="margin:4px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">unseres Strombedarfs</p>
-                                                </td></tr>
-                                            </table>
-                                        </td>
-                                        <td class="stack" width="33%" style="padding:0 0 0 5px; vertical-align:top;">
-                                            <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF4E5; border-top:3px solid #C9A227; border-radius:0 0 6px 6px;">
-                                                <tr><td style="padding:14px 10px; text-align:center;">
-                                                    <p style="margin:0; font-family: Georgia, serif; font-size:24px; color:#2D4A1E;">18.000 €</p>
-                                                    <p style="margin:4px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">Spende der TWL</p>
-                                                </td></tr>
-                                            </table>
-                                        </td>
-                                    </tr>
-                                </table>
+                                <!-- Zahlenkacheln: drei Spalten, rutschen auf schmalen Bildschirmen untereinander -->
+                                <div style="font-size:0; text-align:center;">
+<!--[if mso]><table role="presentation" width="572" cellpadding="0" cellspacing="0" border="0"><tr><td width="190" valign="top"><![endif]-->
+                                    <div class="col col-gap" style="display:inline-block; width:100%; max-width:189px; vertical-align:top; padding:0 5px; box-sizing:border-box;">
+                                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF4E5; border-top:3px solid #C9A227; border-radius:0 0 6px 6px;">
+                                            <tr><td style="padding:14px 10px; text-align:center;">
+                                                <p style="margin:0; font-family: Georgia, serif; font-size:24px; color:#2D4A1E;">13 kWp</p>
+                                                <p style="margin:4px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">Leistung der Anlage</p>
+                                            </td></tr>
+                                        </table>
+                                    </div>
+<!--[if mso]></td><td width="192" valign="top"><![endif]-->
+                                    <div class="col col-gap" style="display:inline-block; width:100%; max-width:189px; vertical-align:top; padding:0 5px; box-sizing:border-box;">
+                                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF4E5; border-top:3px solid #C9A227; border-radius:0 0 6px 6px;">
+                                            <tr><td style="padding:14px 10px; text-align:center;">
+                                                <p style="margin:0; font-family: Georgia, serif; font-size:24px; color:#2D4A1E;">ca. 35 %</p>
+                                                <p style="margin:4px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">unseres Strombedarfs</p>
+                                            </td></tr>
+                                        </table>
+                                    </div>
+<!--[if mso]></td><td width="190" valign="top"><![endif]-->
+                                    <div class="col col-gap" style="display:inline-block; width:100%; max-width:189px; vertical-align:top; padding:0 5px; box-sizing:border-box;">
+                                        <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:#EEF4E5; border-top:3px solid #C9A227; border-radius:0 0 6px 6px;">
+                                            <tr><td style="padding:14px 10px; text-align:center;">
+                                                <p style="margin:0; font-family: Georgia, serif; font-size:24px; color:#2D4A1E;">18.000 €</p>
+                                                <p style="margin:4px 0 0; font-family:Arial, sans-serif; font-size:12px; color:#4A4A3A;">Spende der TWL</p>
+                                            </td></tr>
+                                        </table>
+                                    </div>
+<!--[if mso]></td></tr></table><![endif]-->
+                                </div>
                             </td>
                         </tr>
 
-                        <!-- ═══ BERICHT 5: In Erinnerung an Giovanni ═══ -->
+                        <!-- ═══ BERICHT: In Erinnerung an Giovanni ═══ -->
                         <tr>
-                            <td style="background-color:#F5F0E8; padding:40px 44px 36px; border-top:1px solid #E8E0CC; border-bottom:1px solid #E8E0CC;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#F5F0E8; padding:40px 44px 36px; border-top:1px solid #E8E0CC; border-bottom:1px solid #E8E0CC;">
                                 <p style="margin:0 0 6px; text-align:center; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">In Erinnerung</p>
                                 <h2 style="margin:0; text-align:center; font-family: Georgia, serif; font-size:26px; font-weight:400; color:#2D4A1E; line-height:1.3;">
                                     Giovanni <span style="font-size:20px;">🌈</span>
@@ -361,7 +359,7 @@
                                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                                     <tr>
                                         <td width="3" style="background-color:#C9A227; font-size:0;">&nbsp;</td>
-                                        <td style="padding:2px 0 2px 20px;">
+                                        <td style="padding:2px 0 2px 18px;">
                                             <p style="margin:0 0 12px; font-family: Georgia, serif; font-size:16px; font-style:italic; line-height:1.75; color:#2A2A1E;">
                                                 Giovanni, du warst ein echtes Charakterpferdchen, das vielen beim Putzen das Fürchten gelehrt hat. Aber sobald man auf dir saß, warst du immer eine Lebensversicherung.
                                             </p>
@@ -393,101 +391,80 @@
                             </td>
                         </tr>
 
-                        <!-- ═══ TERMINE: Weihnachtsfeier ═══ -->
+                        <!-- ═══ TERMIN: Weihnachtsfeier. Plakat rechts, auf dem Handy oben ═══ -->
                         <tr>
-                            <td style="background-color:#EEF4E5; padding:32px 44px; border-left:4px solid #2D4A1E;" class="pad-mobile">
-                                <p style="margin:0 0 16px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#2D4A1E;">
+                            <td class="pad-mobile" dir="rtl" style="background-color:#EEF4E5; padding:32px 44px; border-left:4px solid #2D4A1E; font-size:0; text-align:center;">
+                                <p dir="ltr" style="margin:0 0 16px; text-align:left; font-family:Arial, sans-serif; font-size:10px; letter-spacing:3px; text-transform:uppercase; color:#2D4A1E;">
                                     📅 &nbsp;Nächster Termin</p>
-                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                                    <tr>
-                                        <td class="news-text-left" style="vertical-align:top;">
-                                            <h2 style="margin:0 0 12px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#2D4A1E; line-height:1.3;">
-                                                Eine zauberhafte <em style="color:#8B6914;">Weihnachtsfeier</em> auf dem Reiterhof
-                                            </h2>
-                                            <p style="margin:0 0 14px;">
-                                                <span style="display:inline-block; background-color:#2D4A1E; color:#FDFAF3; font-family:Arial, sans-serif; font-size:12px; font-weight:700; padding:5px 10px; border-radius:12px; margin:0 6px 6px 0;">So. 20.12. · 4. Advent</span><span style="display:inline-block; background-color:#C9A227; color:#2A2A1E; font-family:Arial, sans-serif; font-size:12px; font-weight:700; padding:5px 10px; border-radius:12px; margin:0 6px 6px 0;">15:30–18:00 Uhr</span>
-                                            </p>
-                                            <p style="margin:0 0 16px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
-                                                Wir laden Sie herzlich zu unserer traditionellen Weihnachtsfeier ein! Es wartet ein spektakuläres Schauprogramm auf Sie, und für das leibliche Wohl ist gesorgt.
-                                            </p>
-                                            <p style="margin:0 0 10px; font-family:Arial, sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#8B6914; border-bottom:1px solid #C9A227; padding-bottom:6px;">Das Programm</p>
-                                            <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 16px;">
-                                                <tr>
-                                                    <td style="padding:4px 12px 4px 0; font-family:Arial, sans-serif; font-size:13px; font-weight:700; color:#2D4A1E; white-space:nowrap;">ab 15:45</td>
-                                                    <td style="padding:4px 0; font-family:Arial, sans-serif; font-size:14px; color:#4A4A3A;">Ponyreiten</td>
-                                                </tr>
-                                                <tr>
-                                                    <td style="padding:4px 12px 4px 0; font-family:Arial, sans-serif; font-size:13px; font-weight:700; color:#2D4A1E; white-space:nowrap;">ab 17:00</td>
-                                                    <td style="padding:4px 0; font-family:Arial, sans-serif; font-size:14px; color:#4A4A3A;">Aufführungen</td>
-                                                </tr>
-                                                <tr>
-                                                    <td style="padding:4px 12px 4px 0; font-family:Arial, sans-serif; font-size:13px; font-weight:700; color:#2D4A1E; white-space:nowrap;">ab 18:00</td>
-                                                    <td style="padding:4px 0; font-family:Arial, sans-serif; font-size:14px; color:#4A4A3A;">Besuch vom Nikolaus 🎅</td>
-                                                </tr>
-                                            </table>
-                                            <p style="margin:0 0 16px; font-family:Arial, sans-serif; font-size:13px; color:#4A4A3A; line-height:1.9;">
-                                                <strong>Wo:</strong> Reiterhof Kinderhilfe, Spreeallee 3, 67071 Ludwigshafen am Rhein<br>
-                                                <strong>Parken:</strong> bitte bei Dehner
-                                            </p>
-                                            <a href="https://www.reiterhof-kinderhilfe.de/neuigkeiten-termine/weihnachtsfeier-2026/"
-                                                style="font-family:Arial, sans-serif; font-size:13px; color:#2D4A1E; font-weight:600; text-decoration:none; border-bottom:1px solid #C9A227;">Zur Weihnachtsfeier auf unserer Website →</a>
-                                        </td>
-                                        <td class="news-spacer" width="20">&nbsp;</td>
-                                        <td class="news-img-right" width="160" style="vertical-align:top;">
-                                            <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/weihnachtsfeier-2026-einladung.jpg"
-                                                alt="Einladungsflyer: Eine zauberhafte Weihnachtsfeier auf dem Reiterhof am 20. Dezember von 15:30 bis 18:00 Uhr" width="160"
-                                                style="width:160px; height:auto; display:block; border-radius:8px;">
-                                        </td>
-                                    </tr>
-                                </table>
+<!--[if mso]><table role="presentation" width="568" cellpadding="0" cellspacing="0" border="0" dir="rtl"><tr><td width="180" valign="top" dir="ltr"><![endif]-->
+                                <div class="col col-img" dir="ltr" style="display:inline-block; width:100%; max-width:180px; vertical-align:top; padding:0 0 18px 20px; box-sizing:border-box;">
+                                    <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/weihnachtsfeier-2026-einladung.jpg"
+                                        alt="Einladungsflyer: Eine zauberhafte Weihnachtsfeier auf dem Reiterhof am 20. Dezember von 15:30 bis 18:00 Uhr" width="160"
+                                        style="width:100%; max-width:160px; height:auto; display:block; border-radius:8px;">
+                                </div>
+<!--[if mso]></td><td width="388" valign="top" dir="ltr"><![endif]-->
+                                <div class="col" dir="ltr" style="display:inline-block; width:100%; max-width:386px; vertical-align:top; text-align:left;">
+                                    <h2 class="h2-mobile" style="margin:0 0 12px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#2D4A1E; line-height:1.3;">
+                                        Eine zauberhafte <em style="color:#8B6914;">Weihnachtsfeier</em> auf dem Reiterhof
+                                    </h2>
+                                    <p style="margin:0 0 14px;">
+                                        <span style="display:inline-block; background-color:#2D4A1E; color:#FDFAF3; font-family:Arial, sans-serif; font-size:12px; font-weight:700; padding:5px 10px; border-radius:12px; margin:0 6px 6px 0;">So. 20.12. · 4. Advent</span><span style="display:inline-block; background-color:#C9A227; color:#2A2A1E; font-family:Arial, sans-serif; font-size:12px; font-weight:700; padding:5px 10px; border-radius:12px; margin:0 6px 6px 0;">15:30–18:00 Uhr</span>
+                                    </p>
+                                    <p style="margin:0 0 16px; font-family: Arial, sans-serif; font-size:15px; line-height:1.7; color:#4A4A3A;">
+                                        Wir laden Sie herzlich zu unserer traditionellen Weihnachtsfeier ein! Es wartet ein spektakuläres Schauprogramm auf Sie, und für das leibliche Wohl ist gesorgt.
+                                    </p>
+                                    <p style="margin:0 0 10px; font-family:Arial, sans-serif; font-size:11px; letter-spacing:2px; text-transform:uppercase; color:#8B6914; border-bottom:1px solid #C9A227; padding-bottom:6px;">Das Programm</p>
+                                    <table role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 0 16px;">
+                                        <tr>
+                                            <td style="padding:4px 12px 4px 0; font-family:Arial, sans-serif; font-size:13px; font-weight:700; color:#2D4A1E; white-space:nowrap;">ab 15:45</td>
+                                            <td style="padding:4px 0; font-family:Arial, sans-serif; font-size:14px; color:#4A4A3A;">Ponyreiten</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="padding:4px 12px 4px 0; font-family:Arial, sans-serif; font-size:13px; font-weight:700; color:#2D4A1E; white-space:nowrap;">ab 17:00</td>
+                                            <td style="padding:4px 0; font-family:Arial, sans-serif; font-size:14px; color:#4A4A3A;">Aufführungen</td>
+                                        </tr>
+                                        <tr>
+                                            <td style="padding:4px 12px 4px 0; font-family:Arial, sans-serif; font-size:13px; font-weight:700; color:#2D4A1E; white-space:nowrap;">ab 18:00</td>
+                                            <td style="padding:4px 0; font-family:Arial, sans-serif; font-size:14px; color:#4A4A3A;">Besuch vom Nikolaus 🎅</td>
+                                        </tr>
+                                    </table>
+                                    <p style="margin:0 0 16px; font-family:Arial, sans-serif; font-size:13px; color:#4A4A3A; line-height:1.9;">
+                                        <strong>Wo:</strong> Reiterhof Kinderhilfe, Spreeallee 3, 67071 Ludwigshafen am Rhein<br>
+                                        <strong>Parken:</strong> bitte bei Dehner
+                                    </p>
+                                    <p style="margin:0;"><a href="https://www.reiterhof-kinderhilfe.de/neuigkeiten-termine/weihnachtsfeier-2026/"
+                                        style="font-family:Arial, sans-serif; font-size:13px; color:#2D4A1E; font-weight:600; text-decoration:none; border-bottom:1px solid #C9A227;">Zur Weihnachtsfeier auf unserer Website →</a></p>
+                                </div>
+<!--[if mso]></td></tr></table><![endif]-->
                             </td>
                         </tr>
 
-                        <!-- ═══ SPENDEN CTA ═══ -->
+                        <!-- ═══ SPENDEN ═══ -->
                         <tr>
-                            <td style="background-color:#FFFFFF; padding:36px 44px; text-align:center; border-top:3px solid #C9A227;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#FFFFFF; padding:36px 44px; text-align:center; border-top:3px solid #C9A227;">
                                 <p style="margin:0 0 6px; font-family:Arial, sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">
                                     Jetzt spenden</p>
                                 <h3 style="margin:0 0 12px; font-family: Georgia, serif; font-size:24px; font-weight:400; color:#2D4A1E; line-height:1.3;">
                                     Jede Spende bringt<br><em style="color:#C9A227;">ein Kind zum Strahlen</em>
                                 </h3>
-                                <p style="margin:0 0 24px; font-family:Arial, sans-serif; font-size:14px; line-height:1.6; color:#4A4A3A;">
+                                <p style="margin:0 0 20px; font-family:Arial, sans-serif; font-size:14px; line-height:1.6; color:#4A4A3A;">
                                     Überweisen Sie direkt, so einfach wie möglich:
                                 </p>
+                                <!-- Betragsbuttons: brechen auf schmalen Bildschirmen von selbst um -->
+                                <p style="margin:0 0 20px; font-size:0;">
+                                    <a class="btn" href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2010%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2010%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
+                                        style="display:inline-block; margin:0 4px 8px; background-color:#FFFFFF; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 18px; border-radius:4px;">10 €</a>
+                                    <a class="btn" href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2025%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2025%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
+                                        style="display:inline-block; margin:0 4px 8px; background-color:#2D4A1E; border:2px solid #2D4A1E; color:#FDFAF3; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 18px; border-radius:4px;">25 €</a>
+                                    <a class="btn" href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2050%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2050%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
+                                        style="display:inline-block; margin:0 4px 8px; background-color:#FFFFFF; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 18px; border-radius:4px;">50 €</a>
+                                    <a class="btn" href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende&body=Hallo%2C%0A%0Aich%20m%C3%B6chte%20_%20%E2%82%AC%20spenden%20und%20werde%20den%20Betrag%20%C3%BCberweisen%20(DE90%205455%200010%200193%204007%2069).%0A%0AVielen%20Dank!"
+                                        style="display:inline-block; margin:0 4px 8px; background-color:#FFFFFF; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 18px; border-radius:4px;">Anderer Betrag</a>
+                                </p>
 
-                                <!-- Betragsbuttons -->
-                                <table class="donation-options" role="presentation" cellpadding="0" cellspacing="0" border="0" style="margin:0 auto 28px;">
-                                    <tr>
-                                        <td class="donation-option" style="padding:0 5px;">
-                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2010%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2010%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
-                                                style="display:inline-block; background-color:#FFFFFF; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 16px; border-radius:4px;">
-                                                10 €
-                                            </a>
-                                        </td>
-                                        <td class="donation-option" style="padding:0 5px;">
-                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2025%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2025%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
-                                                style="display:inline-block; background-color:#2D4A1E; color:#FDFAF3; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:13px 20px; border-radius:4px;">
-                                                25 €
-                                            </a>
-                                        </td>
-                                        <td class="donation-option" style="padding:0 5px;">
-                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende%2050%20%E2%82%AC&body=Hallo%2C%0A%0Aich%20habe%20soeben%2050%20%E2%82%AC%20auf%20Ihr%20Konto%20%C3%BCberwiesen%20(DE90%205455%200010%200193%204007%2069)%20und%20bitte%20ggf.%20um%20eine%20Spendenbescheinigung.%0A%0AVielen%20Dank!"
-                                                style="display:inline-block; background-color:#FFFFFF; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:14px; font-weight:700; text-decoration:none; padding:11px 16px; border-radius:4px;">
-                                                50 €
-                                            </a>
-                                        </td>
-                                        <td class="donation-option" style="padding:0 5px;">
-                                            <a href="mailto:reiterhof-kinderhilfe@web.de?subject=Spende&body=Hallo%2C%0A%0Aich%20m%C3%B6chte%20_%20%E2%82%AC%20spenden%20und%20werde%20den%20Betrag%20%C3%BCberweisen%20(DE90%205455%200010%200193%204007%2069).%0A%0AVielen%20Dank!"
-                                                style="display:inline-block; background-color:#FFFFFF; border:2px solid #2D4A1E; color:#2D4A1E; font-family:Arial, sans-serif; font-size:13px; font-weight:700; text-decoration:none; padding:11px 14px; border-radius:4px;">
-                                                Anderer Betrag
-                                            </a>
-                                        </td>
-                                    </tr>
-                                </table>
-
-                                <!-- IBAN Box -->
-                                <table role="presentation" cellpadding="0" cellspacing="0" border="0"
-                                    style="margin:0 auto; background-color:#EEF4E5; border:1px solid #C9A227; border-radius:6px; width:100%; max-width:420px;">
+                                <!-- Bankverbindung -->
+                                <table role="presentation" cellpadding="0" cellspacing="0" border="0" width="100%"
+                                    style="margin:0 auto; background-color:#EEF4E5; border:1px solid #C9A227; border-radius:6px; max-width:420px;">
                                     <tr>
                                         <td style="padding:16px 20px; text-align:left;">
                                             <p style="margin:0 0 6px; font-family:Arial, sans-serif; font-size:10px; letter-spacing:2px; text-transform:uppercase; color:#2D4A1E;">Bankverbindung</p>
@@ -507,46 +484,43 @@
                             </td>
                         </tr>
 
-                        <!-- ═══ PATENPFERD SPOTLIGHT ═══ -->
+                        <!-- ═══ PFERD DES MONATS. Kreisbild links, auf dem Handy mittig oben ═══ -->
                         <tr>
-                            <td style="background-color:#F5F0E8; padding:36px 44px;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#F5F0E8; padding:36px 44px;">
                                 <p style="margin:0 0 20px; font-family:Arial, sans-serif; font-size:11px; letter-spacing:3px; text-transform:uppercase; color:#8B6914;">
                                     🐴 &nbsp;Pferd des Monats</p>
-                                <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                                    <tr>
-                                        <td class="paten-img" width="140" style="vertical-align:top;">
-                                            <div style="display:inline-block; width:120px; height:120px; border-radius:60px; border:3px solid #C9A227; overflow:hidden; box-sizing:border-box;">
-                                                <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/franz-portrait.jpg"
-                                                    alt="Der Schwarzwälder Wallach Franz mit weißer Blesse" width="114"
-                                                    style="width:114px; height:114px; object-fit:cover; display:block; object-position: center center;">
-                                            </div>
-                                        </td>
-                                        <td class="paten-text" style="padding-left:20px; vertical-align:top;">
-                                            <h3 style="margin:0 0 8px; font-family: Georgia, serif; font-size:20px; font-weight:400; color:#2D4A1E;">Franz</h3>
-                                            <p style="margin:0 0 12px; font-family:Arial, sans-serif; font-size:12px; color:#8B6914; letter-spacing:1px; text-transform:uppercase;">
-                                                Schwarzwälder Wallach · 3 Jahre · seit Oktober 2026 auf dem Hof
-                                            </p>
-                                            <p style="margin:0; font-family:Arial, sans-serif; font-size:14px; line-height:1.7; color:#4A4A3A;">
-                                                Im Oktober haben wir Ihnen Franz als Neuzugang vorgestellt, jetzt ist er unser Pferd des Monats. Der Neffe unserer Carla stammt von Züchter Franz Rieder aus Waldkirch und wurde uns wegen seiner freundlichen, menschenzugewandten Art, seines tragfähigen Rückens und seiner weichen Bewegungen empfohlen. Gerade lernt er in seiner Grundausbildung Schritt für Schritt alles, was ein Therapiepferd können muss. Wir halten Sie über seine Fortschritte auf dem Laufenden!
-                                            </p>
+                                <div style="font-size:0;">
+<!--[if mso]><table role="presentation" width="572" cellpadding="0" cellspacing="0" border="0"><tr><td width="140" valign="top"><![endif]-->
+                                    <div class="col center-mobile" style="display:inline-block; width:100%; max-width:140px; vertical-align:top; padding-bottom:16px;">
+                                        <div style="display:inline-block; width:120px; height:120px; border-radius:60px; border:3px solid #C9A227; overflow:hidden; box-sizing:border-box;">
+                                            <img src="https://www.reiterhof-kinderhilfe.de/newsletter/2026-12/franz-portrait.jpg"
+                                                alt="Der Schwarzwälder Wallach Franz mit weißer Blesse" width="114"
+                                                style="width:114px; height:114px; display:block;">
+                                        </div>
+                                    </div>
+<!--[if mso]></td><td width="432" valign="top"><![endif]-->
+                                    <div class="col" style="display:inline-block; width:100%; max-width:430px; vertical-align:top;">
+                                        <h3 style="margin:0 0 8px; font-family: Georgia, serif; font-size:20px; font-weight:400; color:#2D4A1E;">Franz</h3>
+                                        <p style="margin:0 0 12px; font-family:Arial, sans-serif; font-size:12px; color:#8B6914; letter-spacing:1px; text-transform:uppercase;">
+                                            Schwarzwälder Wallach · 3 Jahre · seit Oktober 2026 auf dem Hof
+                                        </p>
+                                        <p style="margin:0; font-family:Arial, sans-serif; font-size:14px; line-height:1.7; color:#4A4A3A;">
+                                            Im Oktober haben wir Ihnen Franz als Neuzugang vorgestellt, jetzt ist er unser Pferd des Monats. Der Neffe unserer Carla stammt von Züchter Franz Rieder aus Waldkirch und wurde uns wegen seiner freundlichen, menschenzugewandten Art, seines tragfähigen Rückens und seiner weichen Bewegungen empfohlen. Gerade lernt er in seiner Grundausbildung Schritt für Schritt alles, was ein Therapiepferd können muss. Wir halten Sie über seine Fortschritte auf dem Laufenden!
+                                        </p>
+                                        <p style="margin:14px 0 0;">
                                             <a href="https://www.reiterhof-kinderhilfe.de/kontakt"
-                                                style="display:inline-block; margin-top:14px; font-family:Arial, sans-serif; font-size:12px; color:#2D4A1E; font-weight:600; text-decoration:none; border-bottom:2px solid #C9A227; padding-bottom:2px;">
-                                                Pate werden →
-                                            </a>
-                                            &nbsp;&nbsp;
-                                            <a href="https://www.reiterhof-kinderhilfe.de/aktuelle-pferde/franz/"
-                                                style="display:inline-block; margin-top:14px; font-family:Arial, sans-serif; font-size:12px; color:#2D4A1E; font-weight:600; text-decoration:none; border-bottom:2px solid #C9A227; padding-bottom:2px;">
-                                                Mehr über Franz →
-                                            </a>
-                                        </td>
-                                    </tr>
-                                </table>
+                                                style="display:inline-block; margin:0 18px 6px 0; font-family:Arial, sans-serif; font-size:12px; color:#2D4A1E; font-weight:600; text-decoration:none; border-bottom:2px solid #C9A227; padding-bottom:2px;">Pate werden →</a><a href="https://www.reiterhof-kinderhilfe.de/aktuelle-pferde/franz/"
+                                                style="display:inline-block; margin:0 0 6px; font-family:Arial, sans-serif; font-size:12px; color:#2D4A1E; font-weight:600; text-decoration:none; border-bottom:2px solid #C9A227; padding-bottom:2px;">Mehr über Franz →</a>
+                                        </p>
+                                    </div>
+<!--[if mso]></td></tr></table><![endif]-->
+                                </div>
                             </td>
                         </tr>
 
                         <!-- ═══ WEIHNACHTSGRUSS ═══ -->
                         <tr>
-                            <td style="background-color:#2D4A1E; padding:40px 44px; text-align:center; border-top:3px solid #C9A227;" class="pad-mobile">
+                            <td class="pad-mobile" style="background-color:#2D4A1E; padding:40px 44px; text-align:center; border-top:3px solid #C9A227;">
                                 <p style="margin:0 0 10px; font-family: Georgia, serif; font-size:16px; letter-spacing:8px; color:#C9A227;">✦ ✦ ✦</p>
                                 <h3 style="margin:0 0 14px; font-family: Georgia, serif; font-size:30px; font-weight:400; font-style:italic; color:#FDFAF3; line-height:1.2;">
                                     Frohe Weihnachten!</h3>
@@ -559,7 +533,7 @@
 
                         <!-- ═══ FOOTER ═══ -->
                         <tr>
-                            <td style="background-color:#2A2A1E; padding:32px 44px; border-radius:0 0 12px 12px; text-align:center;" class="pad-mobile">
+                            <td class="pad-mobile round-bottom" style="background-color:#2A2A1E; padding:32px 44px; border-radius:0 0 12px 12px; text-align:center;">
                                 <div style="margin:0 0 12px; font-family:Arial, sans-serif; font-size:13px; letter-spacing:3px; text-transform:uppercase; color:#C9A227;">
                                     Reiterhof Kinderhilfe e.V.</div>
                                 <p style="margin:0 0 8px; font-family:Arial, sans-serif; font-size:13px; color:#E8E0CC; line-height:1.6;">
