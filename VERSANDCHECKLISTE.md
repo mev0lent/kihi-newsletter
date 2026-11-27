@@ -15,7 +15,7 @@ Für jede Ausgabe eine Kopie dieser Checkliste in das Versandprotokoll übernehm
 
 - [ ] Absender und Domain-Authentifizierung geprüft.
 - [ ] Empfängerliste und Ausschlüsse stimmen; Abmeldungen und Sperren bleiben wirksam.
-- [ ] Vorschau mit Vorname und ohne Vorname geprüft, außerdem mit Umlauten und Sonderzeichen im Namen.
+- [ ] Nur falls die Ausgabe `contact.FIRSTNAME` nutzt: Vorschau mit und ohne Vorname geprüft, außerdem mit Umlauten und Sonderzeichen im Namen.
 - [ ] Testmails in Gmail, Outlook und Apple Mail geprüft; Desktop und schmale Mobilansicht, Bilder deaktiviert, lesbare Texte und Links. Nicht verfügbare Clients ausdrücklich als ungeprüft dokumentiert.
 - [ ] Berichtsspalten, Terminbereich, Spendenbuttons und Patenpferd ohne abgeschnittene Inhalte geprüft.
 - [ ] Alle Bild- und Weblinks im empfangenen Test geöffnet; Browseransicht funktioniert.

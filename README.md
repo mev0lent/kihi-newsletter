@@ -4,7 +4,7 @@ Drei gepflegte HTML-Vorlagen für den manuellen Versand mit Brevo. Kein Server, 
 
 | Vorlage | Inhalt |
 |---|---|
-| [newsletter-1-monatsbericht.html](newsletter-1-monatsbericht.html) | Persönliche Anrede, Berichte mit wechselnder Bildposition, Termine, Spenden und Patenpferd |
+| [newsletter-1-monatsbericht.html](newsletter-1-monatsbericht.html) | Design der Ausgabe Dezember 2026: Inhaltsübersicht, vier Berichtsformen (Akzentbalken mit Bild, dunkler Block mit Bilderpaar, Text mit Zahlenkacheln, zentrierter Zitatblock), Zahlenband, Termine, Spenden, Pferd des Monats und Schlussgruß |
 | [newsletter-2-event-einladung.html](newsletter-2-event-einladung.html) | Einladung, Veranstaltungsdetails, Kartenreservierung und Helferaufruf |
 | [newsletter-3-digest.html](newsletter-3-digest.html) | Kompakte Nachrichten, Termin, Patenschaft und Dank |
 
@@ -13,10 +13,10 @@ Die vorhandenen Dateien für April bis Juli 2026 sind historische Ausgaben und b
 ## Neue Ausgabe erstellen
 
 1. Die passende Vorlage kopieren, z. B. nach `newsletter-2026-11.html`. Nicht eine alte Ausgabe als Ausgangspunkt verwenden.
-2. Alle `[[MARKER]]` ersetzen: Ausgabe, Vorschautext, Texte, Termine, Bildadressen und Bildbeschreibungen. Nicht benötigte Inhaltsblöcke vollständig entfernen. Berichts- und Terminblöcke dürfen kopiert werden.
+2. Alle `[[MARKER]]` ersetzen: Ausgabe, Vorschautext, Texte, Termine, Bildadressen und Bildbeschreibungen. Nicht benötigte Inhaltsblöcke vollständig entfernen; optionale Blöcke sind in der Vorlage mit `OPTIONAL` gekennzeichnet. Berichts- und Terminblöcke dürfen kopiert werden. Für Abwechslung die Berichtsformen mischen, statt einen Block mehrfach hintereinander zu verwenden.
 3. Texte in HTML korrekt schreiben: `&` als `&amp;`, `<` als `&lt;`, Anführungszeichen in Attributen als `&quot;`. Keine fremden HTML-Schnipsel ungeprüft einfügen. Bild- und Webadressen müssen absolute HTTPS-Adressen sein; Leerzeichen in Links als `%20` schreiben.
    Bilder liegen als JPG (max. ca. 1300 px breit) im Website-Repository unter `public/newsletter/JJJJ-MM/` und werden nach dem Push als `https://www.reiterhof-kinderhilfe.de/newsletter/JJJJ-MM/datei.jpg` ausgeliefert. Erst versenden, wenn die Bilder unter dieser Adresse erreichbar sind. Bereits versendete Bilder nie löschen oder umbenennen.
-4. `{{ unsubscribe }}`, `{{ mirror }}` und die optionale Anrede mit `contact.FIRSTNAME` unverändert lassen. Nur diese Empfängerfunktionen werden von Brevo aufgelöst. Redaktionsinhalte sind gewöhnliches HTML.
+4. `{{ unsubscribe }}` und `{{ mirror }}` unverändert lassen. Die Anrede ist bewusst fest, ohne Vornamen. Der Preflight erlaubt `contact.FIRSTNAME` weiterhin, die Vorlagen nutzen es aber nicht. Nur diese Empfängerfunktionen werden von Brevo aufgelöst. Redaktionsinhalte sind gewöhnliches HTML.
 5. Die Ausgabe lokal prüfen, in Brevo importieren und die [Versandcheckliste](VERSANDCHECKLISTE.md) abarbeiten.
 
 ## Lokale Prüfungen

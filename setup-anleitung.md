@@ -29,7 +29,7 @@ Die genauen Werte liefert Brevo für das Konto: [Domain-Authentifizierung](https
 
 1. Berechtigte Kontakte aus dem bisherigen System exportieren. Die Exportdatei geschützt und außerhalb des Repositorys aufbewahren.
 2. In Brevo unter Kontakte die Importfunktion öffnen und die Newsletter-Liste auswählen oder anlegen.
-3. E-Mail auf das E-Mail-Attribut und Vorname auf das tatsächliche Attribut `FIRSTNAME` zuordnen. Die Vorlagen verwenden `contact.FIRSTNAME`.
+3. E-Mail auf das E-Mail-Attribut und Vorname auf das tatsächliche Attribut `FIRSTNAME` zuordnen. Die Vorlagen nutzen den Vornamen derzeit nicht; das Attribut bleibt für eine spätere Personalisierung erhalten.
 4. Importvorschau, Zuordnung und Sperrstatus prüfen, dann importieren. Temporäre Exportdateien nach der geltenden internen Aufbewahrungspraxis behandeln.
 
 ## 5. Anmeldung mit Double Opt-In
@@ -38,7 +38,6 @@ Die genauen Werte liefert Brevo für das Konto: [Domain-Authentifizierung](https
 2. Double Opt-In, die Bestätigungsmail und die Ziel-Liste konfigurieren.
 3. Den von Brevo bereitgestellten Einbettungscode an der gewünschten Stelle auf der Website einfügen.
 4. Mit einer eigenen Testadresse den Ablauf prüfen: vor Bestätigung kein Newsletter-Empfang; nach Bestätigung richtiger Listenstatus und dokumentierte Bestätigung.
-5. Eine zweite Testadresse ohne Vornamen verwenden, um die allgemeine Anrede zu prüfen.
 
 Die Vorlagen ersetzen weder das Formular noch dessen Bestätigungsmail. Die Live-Konfiguration muss im Konto erfolgen.
 
@@ -58,7 +57,7 @@ Die drei gepflegten Vorlagen liegen neben dieser Datei:
 4. Absender, Betreff und Vorschautext in Brevo setzen. Vorschautext und HTML-Preheader aufeinander abstimmen.
 5. In der Brevo-Vorschau und in echten Testmails die Ausgabe prüfen.
 
-`{{ unsubscribe }}` erzeugt die Abmeldung; `{{ mirror }}` erzeugt den Browser-Link. Diese Variablen nicht durch feste Adressen ersetzen. Die Anrede verwendet optional `{{ contact.FIRSTNAME }}`. Die [Brevo-Dokumentation](https://help.brevo.com/hc/en-us/articles/4402386448530--Manual-Personalize-your-messages-with-dynamic-content-Brevo-Template-Language) beschreibt die Variablen.
+`{{ unsubscribe }}` erzeugt die Abmeldung; `{{ mirror }}` erzeugt den Browser-Link. Diese Variablen nicht durch feste Adressen ersetzen. Die Anrede ist fest; als einzige Personalisierung wäre `{{ contact.FIRSTNAME }}` erlaubt. Die [Brevo-Dokumentation](https://help.brevo.com/hc/en-us/articles/4402386448530--Manual-Personalize-your-messages-with-dynamic-content-Brevo-Template-Language) beschreibt die Variablen.
 
 ## 7. Freigeben, versenden und abschließen
 
